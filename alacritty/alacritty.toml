@@ -1,5 +1,6 @@
 [window]
-dimensions = { columns = 100, lines = 29}
+dimensions = { columns = 100, lines = 29 }
+opacity = 1
 
 [font]
 size = 14
@@ -8,3 +9,8 @@ normal = { family = "FiraCode Nerd Font" }
 [cursor]
 style = { shape = "Beam", blinking = "On" }
 
+[colors]
+# transparent_background_colors = true
+
+[env]
+# TERM = "alacritty-direct"
